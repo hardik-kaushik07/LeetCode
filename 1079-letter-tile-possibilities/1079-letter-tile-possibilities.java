@@ -17,22 +17,24 @@ class Solution {
     //     }
 
 
-    int  count  = 0;
+    // int  count  = 0;
     public int numTilePossibilities(String tiles) {
         char[] arr = tiles.toCharArray();
         Arrays.sort(arr);
         boolean[] vis = new boolean[tiles.length()];
-        solve(arr, vis);
-        return count;
+        
+        return solve(arr, vis);
     }
-    void solve(char[] arr, boolean[] vis){
+    int solve(char[] arr, boolean[] vis){
+        int count = 0;
         for(int i = 0; i < arr.length; i++){
             if(vis[i]) continue;
             if(i>0 && arr[i] == arr[i-1] && !vis[i-1]) continue;
             vis[i] = true;
             count++;
-            solve(arr, vis);
+            count += solve(arr, vis);
             vis[i] = false;
         }
+        return count;
     }
 }
