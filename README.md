@@ -91,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1672-richest-customer-wealth](https://github.com/hardik-kaushik07/LeetCode/tree/master/1672-richest-customer-wealth) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/hardik-kaushik07/LeetCode/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/hardik-kaushik07/LeetCode/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2256-minimum-average-difference](https://github.com/hardik-kaushik07/LeetCode/tree/master/2256-minimum-average-difference) |
 | [2786-visit-array-positions-to-maximize-score](https://github.com/hardik-kaushik07/LeetCode/tree/master/2786-visit-array-positions-to-maximize-score) |
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/hardik-kaushik07/LeetCode/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/hardik-kaushik07/LeetCode/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
@@ -369,6 +370,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0410-split-array-largest-sum](https://github.com/hardik-kaushik07/LeetCode/tree/master/0410-split-array-largest-sum) |
 | [0724-find-pivot-index](https://github.com/hardik-kaushik07/LeetCode/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/hardik-kaushik07/LeetCode/tree/master/1480-running-sum-of-1d-array) |
+| [2256-minimum-average-difference](https://github.com/hardik-kaushik07/LeetCode/tree/master/2256-minimum-average-difference) |
 ## Depth-First Search
 |  |
 | ------- |
