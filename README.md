@@ -313,6 +313,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0608-tree-node](https://github.com/hardik-kaushik07/LeetCode/tree/master/0608-tree-node) |
 | [0610-triangle-judgement](https://github.com/hardik-kaushik07/LeetCode/tree/master/0610-triangle-judgement) |
 | [0626-exchange-seats](https://github.com/hardik-kaushik07/LeetCode/tree/master/0626-exchange-seats) |
+| [0627-swap-sex-of-employees](https://github.com/hardik-kaushik07/LeetCode/tree/master/0627-swap-sex-of-employees) |
 | [1045-customers-who-bought-all-products](https://github.com/hardik-kaushik07/LeetCode/tree/master/1045-customers-who-bought-all-products) |
 | [1070-product-sales-analysis-iii](https://github.com/hardik-kaushik07/LeetCode/tree/master/1070-product-sales-analysis-iii) |
 | [1158-market-analysis-i](https://github.com/hardik-kaushik07/LeetCode/tree/master/1158-market-analysis-i) |
