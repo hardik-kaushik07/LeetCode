@@ -318,6 +318,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1070-product-sales-analysis-iii](https://github.com/hardik-kaushik07/LeetCode/tree/master/1070-product-sales-analysis-iii) |
 | [1158-market-analysis-i](https://github.com/hardik-kaushik07/LeetCode/tree/master/1158-market-analysis-i) |
 | [1164-product-price-at-a-given-date](https://github.com/hardik-kaushik07/LeetCode/tree/master/1164-product-price-at-a-given-date) |
+| [1341-movie-rating](https://github.com/hardik-kaushik07/LeetCode/tree/master/1341-movie-rating) |
 | [1393-capital-gainloss](https://github.com/hardik-kaushik07/LeetCode/tree/master/1393-capital-gainloss) |
 | [3220-odd-and-even-transactions](https://github.com/hardik-kaushik07/LeetCode/tree/master/3220-odd-and-even-transactions) |
 ## Math
